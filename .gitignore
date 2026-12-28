@@ -29,3 +29,37 @@ secrets.tfvars
 *.tfvars
 !example.tfvars
 *.plan
+
+# Secrets and keys
+*.env
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+credentials*.json
+kubeconfig
+*.kubeconfig
+vault_pass*
+.vault_pass*
+!.env.example
+
+# Local settings, editors and OS
+.claude/settings.local.json
+CLAUDE.local.md
+*.swp
+Thumbs.db
+
+# Logs
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Terraform and Ansible
+*.retry
