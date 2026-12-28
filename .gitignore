@@ -1,0 +1,31 @@
+# Terraform
+**/.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+tfplan
+crash.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraform.tfstate.lock.info
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*apikey*
+secrets.tfvars
+**/vault_pass*
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+
+*.tfvars
+!example.tfvars
+*.plan
